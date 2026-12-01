@@ -4,6 +4,7 @@
 
 # 🏁 Checkers Assistant — Damas IA & Overlay
 
+[![Tests](https://github.com/TomasAbalos/Checkers-Assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/TomasAbalos/Checkers-Assistant/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![PyQt6](https://img.shields.io/badge/GUI-PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
 [![OpenCV](https://img.shields.io/badge/Vision-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
