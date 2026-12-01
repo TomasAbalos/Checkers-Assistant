@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "checkers-assistant"
+version = "1.0.0"
+description = "Asistente visual de damas multi-variante con visión artificial, overlay transparente, tablero de práctica y motor de IA integrado"
+authors = [
+    { name = "Tomás Ábalos", email = "tomasabalos2@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python>=4.8",
+    "numpy>=1.24",
+    "mss>=9.0",
+    "PyQt6>=6.5",
+]
+
+[project.optional-dependencies]
+windows = ["dxcam>=0.0.5; sys_platform == 'win32'"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+checkersbot = "checkersbot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["checkersbot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

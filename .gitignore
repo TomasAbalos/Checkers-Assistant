@@ -1,0 +1,43 @@
+# Python virtual environments
+.venv/
+.venv*
+venv/
+ENV/
+.env/
+.env
+.env.*
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging / PyInstaller outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec.bak
+
+# IDE / editor
+.idea/
+.vscode/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and backups
+*.bak
+*.tmp
+*.log
+logs/
